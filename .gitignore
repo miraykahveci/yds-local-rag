@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Veritabanı (yerel olarak üretilir)
+*.db
+*.db-journal
+
+# Kişisel çalışma materyali — telifli olabilir, depoya girmesin
+notlar/*
+!notlar/.gitkeep
+!notlar/baglaclar.md
+!notlar/kelimeler.md
+!notlar/gramer.md
+
+# Model önbelleği
+.cache/
+models/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
